@@ -24,6 +24,8 @@ yarn-error.log*
 
 
 node_modules/
-client/node_modules/
+**/node_modules/
 client/.cache/
-client/node_modules/.cache/
+**/.cache/
+.env
+
